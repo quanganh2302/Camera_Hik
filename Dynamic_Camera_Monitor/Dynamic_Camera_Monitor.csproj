@@ -1,0 +1,231 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5A90CEEB-AB5E-4F16-9E3A-37DE7F2F58CB}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Dynamic_Camera_Monitor</RootNamespace>
+    <AssemblyName>Dynamic_Camera_Monitor</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MaterialSkin, Version=2.3.1.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\MaterialSkin.2.2.3.1\lib\net48\MaterialSkin.dll</HintPath>
+    </Reference>
+    <Reference Include="MvCamCtrl.Net, Version=4.1.0.3, Culture=neutral, PublicKeyToken=52fddfb3f94be800, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\2. Reference Code\Development\DotNet\AnyCpu\MvCamCtrl.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DSM_CustomUI\DSM_Button.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_Card.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_Card.Designer.cs">
+      <DependentUpon>DSM_Card.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_ComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_GridMap.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_QuarterCircleButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_SpecialButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_TabControl.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_Trackbar.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DSM_CustomUI\DSM_Treeview.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="DSM_CustomUI\DSM_Card.resx">
+      <DependentUpon>DSM_Card.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo_svg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close_16dp_FFFFFF_FILL0_wght300_GRAD0_opsz20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close_16dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\close_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-square-12.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-square.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-restore-down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minimize_20dp_FFFFFF_FILL0_wght400_GRAD0_opsz20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\double-arrow-left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\double-arrow-left-orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\double-arrow-right.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\double-arrow-right-orange.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-connected.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-disconnected.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-connected-disable.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-disconnected-disable.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-play.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon-reset-mid-gray.png" />
+    <None Include="Resources\icon-start-mid-gray.png" />
+    <None Include="Resources\icon-stop-mid-gray.png" />
+    <None Include="Resources\icon-stop-orange.png" />
+    <None Include="Resources\icon-stop.png" />
+    <None Include="Resources\icon-reset-orange.png" />
+    <None Include="Resources\icon-reset.png" />
+    <None Include="Resources\icon-triangle-up1.png" />
+    <None Include="Resources\icon-triangle-down.png" />
+    <None Include="Resources\icon-triangle-up.png" />
+    <None Include="Resources\icon-zoom-in.png" />
+    <None Include="Resources\icon-zoom-out.png" />
+    <None Include="Resources\icon-zoom-out-orange.png" />
+    <None Include="Resources\icon-zoom-in-orange.png" />
+    <None Include="Resources\icon-show-cross-line-gray.png" />
+    <None Include="Resources\icon-show-cross-line.png" />
+    <None Include="Resources\icon-show-cross-line-orange.png" />
+    <None Include="Resources\icon-close-window-gray.png" />
+    <None Include="Resources\icon-home.png" />
+    <None Include="Resources\icon-home-gray.png" />
+    <None Include="Resources\icon-arrow-right.png" />
+    <None Include="Resources\icon-arrow-down.png" />
+    <None Include="Resources\icon-connect.png" />
+    <None Include="Resources\icon-connect-orange.png" />
+    <None Include="Resources\icon-connect-mid-gray.png" />
+    <Content Include="Resources\icon-play-gray.png" />
+    <None Include="Resources\icon-play-gray1.png" />
+    <Content Include="Resources\icon-real-size.png" />
+    <None Include="Resources\icon-real-size-gray.png" />
+    <None Include="Resources\icon-vision.png" />
+    <None Include="Resources\icon-vision-orange.png" />
+    <None Include="Resources\icon-close-window-orange.png" />
+    <None Include="Resources\icon-close-window.png" />
+    <None Include="Resources\icon-camera-orange.png" />
+    <None Include="Resources\icon-camera.png" />
+    <Content Include="Resources\icon-real-size-orange.png" />
+    <Content Include="Resources\icon-camera-gray.png" />
+    <None Include="Resources\icon-camera-gray1.png" />
+    <None Include="Resources\icon-grid-gray.png" />
+    <None Include="Resources\icon-grid-orange.png" />
+    <None Include="Resources\icon-grid.png" />
+    <Content Include="Resources\icon-play-disable.png" />
+    <None Include="Resources\icon-stop-circled-orange.png" />
+    <None Include="Resources\icon-stop-circled.png" />
+    <None Include="Resources\icon-play-orange.png" />
+    <None Include="Resources\icon-play-disable1.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
